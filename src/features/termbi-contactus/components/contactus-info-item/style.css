@@ -1,0 +1,11 @@
+.contact-info-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-10);
+    font-weight: var(--font-weight-700); 
+}
+
+.contact-info{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-10);
+    font-weight: var(--font-weight-400); 
+}

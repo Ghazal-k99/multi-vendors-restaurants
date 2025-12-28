@@ -1,0 +1,11 @@
+.reserve-form-label{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+}
+
+.reserve-form-input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

@@ -1,0 +1,10 @@
+@media (max-width: 768px){
+    .our-menu-sec-container{
+        padding: 0 20px;
+    }
+
+    .about-us-text{
+       width: 100%;
+    }
+}
+

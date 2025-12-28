@@ -1,0 +1,30 @@
+.reserve-form-label{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+}
+
+.reserve-form-input{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-400);
+    width: 200px;
+    border-radius: 8px;
+    border: none;
+    color: var(--color-dark-gray);
+}
+
+.notes-input{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-400);
+    border-radius: 8px;
+    border: none;
+    color: var(--color-dark-gray);
+    height: 120px !important;
+    resize: vertical !important; 
+}
+
+.grey-input::placeholder{
+    color: #a6a6a6 !important; 
+}

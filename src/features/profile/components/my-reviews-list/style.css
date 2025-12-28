@@ -1,0 +1,9 @@
+.my-reviews-container{
+    border-radius: 16px;
+}
+
+.my-reviews-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-22);
+    font-weight: var(--font-weight-700);
+}

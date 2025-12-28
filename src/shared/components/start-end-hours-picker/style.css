@@ -1,0 +1,21 @@
+.hour-input {
+  font-family: var(--font-sf-pro);
+  font-size: var(--font-size-12);
+  font-weight: var(--font-weight-400);
+  text-align: center;
+  width: 60px;
+  color: #a6a6a6;
+}
+
+.from-to-label {
+  font-family: var(--font-sf-pro);
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-400);
+}
+
+.from-to{
+  width: auto;
+}
+
+
+

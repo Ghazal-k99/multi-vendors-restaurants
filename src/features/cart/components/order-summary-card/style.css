@@ -1,0 +1,27 @@
+.order-summary-container{
+    font-family: var(--font-inter);
+    border-radius: 16px;
+    
+}
+
+.order-summary-title{
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+}
+
+.total-price-title,
+.delivery-title,
+.grand-total-title{
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-500);
+
+}
+
+.total-price,
+.delivery,
+.grand-total{
+   
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+    color: var(--color-red);
+}

@@ -1,0 +1,33 @@
+.reserve-type-card-container{
+    cursor: pointer;
+    transition: border-color 0.2s;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    min-height: 150px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.reserve-type-card-container.selected{
+    border-color: var(--color-red);
+    box-shadow: none !important;
+}
+
+.reserve-type-card-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-12);
+    font-weight: var(--font-weight-400);
+    
+}
+
+@media (max-width: 768px){
+    .reserve-type-card-container{
+        min-width: 120px;
+        padding: 6px 12px;
+    }
+
+    .reserve-type-card-title{
+        font-size: var(--font-size-10);
+    }
+}

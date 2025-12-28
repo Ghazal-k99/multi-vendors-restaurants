@@ -1,0 +1,36 @@
+.popup-details-food-img{
+    min-height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.popup-details-food-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-700);
+}
+
+.popup-details-food-price{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-700);
+    color: var(--color-orange);
+}
+
+.popup-details-food-description{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-400)
+}
+
+.popup-details-poduct-option-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-500)
+}
+
+.popup-details-special-request-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-500)
+}

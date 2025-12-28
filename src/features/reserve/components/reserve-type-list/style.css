@@ -1,0 +1,7 @@
+@media (max-width: 768px){
+    .reserve-type-list-container{
+        justify-content: center;
+        gap: 1px;
+        flex-wrap: nowrap;
+    }
+}

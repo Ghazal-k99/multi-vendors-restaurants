@@ -1,0 +1,42 @@
+.my-bookings-container{
+    font-family: var( --font-sf-pro);
+    border-radius: 16px;
+    padding: 20px 40px;
+
+}
+
+.my-bookings-title{
+    font-size: var(--font-size-24);
+    font-weight: var( --font-weight-700);
+}
+
+.booking-id{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+}
+
+.booking-date{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+}
+
+.booking-time{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+}
+
+.booking-guests{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+}
+
+.booking-status{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+}
+
+.view-details{
+    font-size: var(--font-size-12);
+    font-weight: var( --font-weight-400);
+    
+}

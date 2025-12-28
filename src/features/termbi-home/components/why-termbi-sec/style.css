@@ -1,0 +1,30 @@
+.why-termbi-sec{
+    background-image: url("../../../../assets/images/why-termbi-decor.png");
+    padding: 80px 190px 80px 190px;
+    height: 400px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    gap: 40px;
+    font-family: var(--font-sf-pro);
+}
+
+.why-termbi-sec p{
+   font-family: var(--font-sf-pro);
+   font-size: var(--font-size-20);
+   font-weight: var(--font-weight-400);
+   color: var(--color-dark-gray); 
+}
+
+@media (max-width: 576px) {
+    .why-termbi-sec{
+        padding: 40px 20px 40px 20px;
+        height: auto;
+        background-size:cover;
+        text-align: center;
+    }
+
+    .why-termbi-sec p{
+        font-size: var(--font-size-18);
+    }
+}

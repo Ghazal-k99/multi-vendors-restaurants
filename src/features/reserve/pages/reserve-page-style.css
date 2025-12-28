@@ -1,0 +1,20 @@
+.reserve-details-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-26);
+    font-weight: var(--font-weight-700);
+}
+
+.reserve-red-word{
+    color: var(--color-red);
+}
+
+.reserve-page-container{
+    padding: 50px 0;
+    gap: 50px;
+}
+
+@media (max-width: 768px){
+    .reserve-page-container{
+        padding: 20px;
+    }
+}

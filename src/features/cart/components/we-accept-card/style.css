@@ -1,0 +1,9 @@
+.we-accept-card-container{
+    font-family: var(--font-inter);
+    border-radius: 16px;
+}
+
+.we-accept-title{
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+}

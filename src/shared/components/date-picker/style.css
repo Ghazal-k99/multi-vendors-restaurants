@@ -1,0 +1,14 @@
+.date-picker-input {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-400);
+}
+
+.date-picker-input .dropdown-toggle {
+    border: none;
+}

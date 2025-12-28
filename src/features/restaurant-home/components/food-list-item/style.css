@@ -1,0 +1,38 @@
+.food-list-item-container{
+    border-bottom: 1px solid var(--color-white-grey);
+    padding: 10px;
+    width: 95%;
+    margin: 0 auto;
+    text-align: left;
+
+     /* Entry animation */
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+    animation: cardFadeIn 0.6s ease forwards;
+
+    /* Hover transition */
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.food-list-item-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-700);
+}
+
+.food-list-item-description{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-400);
+    color: var(--color-dark-gray);
+    margin-top: 8px;
+    width: 60%;
+}
+
+.food-list-item-price{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-700);
+    color: var(--color-orange);
+}   
+

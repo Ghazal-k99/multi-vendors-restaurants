@@ -1,0 +1,35 @@
+.payment-details-container{
+    border-radius: 16px;
+    background-color: var(--color-pink-cream);
+    padding: 40px 100px;
+    width: 90%;
+}
+
+.payment-details-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-600);
+}
+
+.payment-details-form-label{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-500);
+}
+
+.payment-details-container .form-control::placeholder {
+    font-family: var(--font-inter);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-500);
+    color: #999; 
+}
+
+@media (max-width: 768px){
+    .payment-details-container{
+        width: 100%;
+        padding: 20px;
+        flex-wrap: wrap-reverse;
+    }
+
+}
+

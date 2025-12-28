@@ -1,0 +1,9 @@
+.form-column{
+    background-color: var(--color-pink);
+}
+
+.img-col p{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    color: var(--color-light-gray);
+}

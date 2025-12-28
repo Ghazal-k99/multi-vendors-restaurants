@@ -1,0 +1,44 @@
+.view-selector{
+    border-right: 0.5px solid var(  --color-white-grey);
+    padding: 0 80px;
+    gap: 80px;
+}
+
+.sort-type{
+    border-right: 0.5px solid var(  --color-white-grey);
+    padding: 0 80px;
+    gap: 80px;
+}
+
+.download-menu{
+    padding: 0 80px;
+}
+
+@media (max-width: 768px){
+    .view-selector{
+        border-right: none;
+        border-bottom: 0.5px solid var(--color-white-grey);
+        justify-content: center;
+        width: 100%;
+        padding: 10px 0;
+        gap: 30px;
+    }
+
+    .sort-type{
+        border-right: none;
+        border-bottom: 0.5px solid var(--color-white-grey);
+        justify-content: center;
+        width: 100%;
+        padding: 10px 0;
+        gap: 30px;
+    }
+
+    .download-menu{
+        padding: 10px 0;
+    }
+
+    .toggle-button-list-container{
+        flex-wrap: wrap;
+    }
+
+}

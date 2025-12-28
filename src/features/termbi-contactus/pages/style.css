@@ -1,0 +1,39 @@
+.contact-us{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-700);
+}
+
+.contact{
+    color: var(--color-red);
+}
+
+.contact-text{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-400);
+}
+
+.contact-us{
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-700);
+}
+
+.contact-form-col{
+    max-width: 450px;
+}
+
+@media (max-width: 576px) {
+    .contact-form-col{
+        padding: 0 40px ;
+    }
+
+    .contact-text{
+        text-align: center;
+    }
+
+    .contact-img-col{
+        padding: 0 40px;
+    }
+}
+

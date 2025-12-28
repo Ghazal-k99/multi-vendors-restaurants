@@ -1,0 +1,49 @@
+.sidebar-container{
+    font-family: var( --font-sf-pro);
+    padding: 20px 40px;
+    border-radius: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    margin-right: 0;
+}
+
+.user-name{
+    font-size: var(--font-size-16);
+    font-weight: var( --font-weight-500);
+}
+
+.sidebar-label{
+    font-size: var(--font-size-16);
+    font-weight: var( --font-weight-500);
+}
+
+.tabs-container{
+    gap: 50px;
+}
+
+.selected-tab{
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.selected-tab::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -49px;
+    right: -49px;
+    bottom: 0;
+    background-color: var(--color-light-red);
+    z-index: -1;
+    transition: all 0.3s ease;
+}
+
+.sidebar-bottom{
+    margin-top: 36px; 
+}
+
+.sidebar-bottom hr{
+    margin: 0 0 12px 0;
+    border: none;
+    border-top: 1px solid var(--color-muted, #e6e6e6);
+}

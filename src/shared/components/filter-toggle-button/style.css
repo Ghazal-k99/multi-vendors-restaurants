@@ -1,0 +1,19 @@
+.custom-toggle {
+  background-color: transparent !important;
+  border: 1px solid var(--color-light-gray) !important;
+  color: var( --color-dark-gray);
+  font-size: var( --font-size-15);
+  white-space: nowrap;
+}
+
+.custom-toggle:hover {
+  color: var(--color-orange) !important;
+}
+
+.custom-toggle.active,
+.custom-toggle:checked {
+  border: 2px solid var(--color-orange) !important;
+  color: var(--color-dark-gray) !important; 
+  background-color: transparent !important;
+  box-shadow: none !important;
+}

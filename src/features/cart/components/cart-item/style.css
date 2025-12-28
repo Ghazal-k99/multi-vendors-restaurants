@@ -1,0 +1,132 @@
+.cart-item-container {
+  font-family: var(--font-inter);
+  background-color: var(--color-pink-cream);
+  border-radius: 16px;
+  padding: 16px;
+
+  /* Required for hover layering */
+  position: relative;
+  z-index: 1;
+
+  /* Entry animation */
+  opacity: 0;
+  animation: cardFadeIn 0.6s ease forwards;
+
+  /* Hover animation */
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  will-change: transform, box-shadow;
+}
+
+@keyframes cardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ✅ Hover works perfectly */
+.cart-item-container:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* =============================
+   Text Styles
+============================= */
+.product-name {
+  font-size: var(--font-size-18);
+  font-weight: var(--font-weight-500);
+}
+
+.discount {
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-500);
+  color: var(--color-yellow);
+}
+
+.price {
+  font-size: var(--font-size-16);
+  font-weight: var(--font-weight-500);
+  color: var(--color-white-grey);
+}
+
+.discount-price {
+  font-size: var(--font-size-18);
+  font-weight: var(--font-weight-500);
+  color: var(--color-red);
+}
+
+/* =============================
+   Buttons
+============================= */
+.minus-btn,
+.plus-btn {
+  background-color: var(--color-pink-cream);
+  color: var(--color-dark-gray);
+  border: 1px solid var(--color-white-grey);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.minus-btn:hover,
+.plus-btn:hover {
+  background-color: var(--color-red);
+  transform: scale(1.05);
+  border: none;
+}
+
+.minus-btn:active,
+.plus-btn:active {
+  transform: scale(0.95);
+}
+
+/* =============================
+   Delete Button Animation
+============================= */
+.delete-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.delete-btn img {
+  transition: transform 0.25s ease;
+}
+
+.delete-btn:hover img {
+  transform: scale(1.2) rotate(-8deg);
+}
+
+.delete-btn:active img {
+  transform: scale(0.9);
+}
+
+/* =============================
+   Image
+============================= */
+.cart-item-img {
+  border-radius: 16px;
+  transition: transform 0.35s ease;
+}
+
+.cart-item-container:hover .cart-item-img {
+  transform: scale(1.05);
+}
+
+/* =============================
+   Responsive
+============================= */
+@media (max-width: 768px) {
+  .details-container {
+    flex-wrap: wrap;
+  }
+
+  /* Disable hover transform on mobile */
+  .cart-item-container:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}

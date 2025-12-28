@@ -1,0 +1,17 @@
+.pricing-packages-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-36);
+    font-weight: var( --font-weight-700);
+}
+
+h3 span {
+    color: var(--color-red);
+}
+
+@media (max-width: 992px) {
+    .pricing-packages-title{
+        text-align: center;
+        font-size: var(--font-size-32);
+        margin-bottom: 50px;
+    }
+}    

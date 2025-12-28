@@ -1,0 +1,43 @@
+.sec-container{
+    font-family: var(--font-sf-pro);
+}
+
+.termbi-features-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-38);
+    font-weight: var( --font-weight-700);
+}
+
+.dashboard-title{
+    font-size: var(--font-size-38);
+    font-weight: var(--font-weight-700);
+}
+
+.dashboard-text{
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-400); 
+    color: var(--color-gray);
+    max-width: 400px;
+}
+
+.dashboard-row {
+    align-items: flex-start !important;
+}
+
+@media (max-width: 576px) {
+    .termbi-features-title{
+        text-align: center;
+        font-size: var(--font-size-32);
+        margin-bottom: 50px;
+    } 
+    
+    .dashboard-title{
+        text-align: center;
+        font-size: var(--font-size-28)
+    }
+    
+    .dashboard-text{
+        text-align: center;
+        
+    }
+}

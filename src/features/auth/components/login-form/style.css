@@ -1,0 +1,41 @@
+.login-form-container {
+    background-color: var(--color-pink );
+    padding: 100px;
+}
+
+.login-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-600);
+}
+
+.input-label {
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-500);
+}
+
+.new-in-termbi{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-14);
+}
+
+.login-button{
+    background-color: var(--color-red);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-700);
+    border: none;
+}
+
+.register-btn{
+    text-decoration: none;
+    color: var(--color-red);
+    font-size: var(--font-size-14);
+}
+
+@media (max-width: 992px) {
+    .login-form-container {
+    padding: 0px;
+}
+}
+

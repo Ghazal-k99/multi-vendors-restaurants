@@ -1,0 +1,174 @@
+.hero-container{
+    background-color: var(--color-pink);
+    
+    height: 100vh;
+    
+  opacity: 0;
+  transform: translateY(25px) scale(0.96);
+  animation: cardFadeIn 0.6s ease forwards;
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.hero-text{
+    max-width: 450px;
+}
+
+.hero-slider-img{
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.hero-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-700);
+}
+
+.hero-details{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-28);
+    font-weight: var(--font-weight-500); 
+}
+
+.hero-location{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-400);
+}
+
+.rating-title{
+    font-family: var(--font-sf-pro);
+}
+
+.colored-text{
+    color: var(--color-orange);
+}
+
+.rating-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-400);
+}
+
+.rating{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-22);
+    font-weight: var(--font-weight-400);
+}
+
+@media (min-width: 769px){
+    .hero-text{
+        align-items: flex-start !important;
+        text-align: left;
+    }
+
+    .hero-title{
+        text-align: left;
+    }
+
+    .hero-details{
+        text-align: left;
+    }
+
+    .restaurant-location{
+        justify-content: flex-start !important;
+    }
+
+    .rating-section {
+        justify-content: flex-start !important;
+    }
+}
+
+@media (max-width: 768px){
+    .hero-text{
+        width: 100%;
+        align-items: center !important;
+        text-align: center;
+        padding: 0;
+        margin: 0;
+        padding-top: 30px;
+    }
+
+    .hero-title{
+        font-size: var(--font-size-32);
+        text-align: center;
+    }
+
+    .hero-details{
+        font-size: var(--font-size-28);
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .hero-location{
+        font-size: var(--font-size-16);
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    .restaurant-location{
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    .rating-section {
+        justify-content: center !important;
+    }
+
+    .rating-title{
+        font-size: var(--font-size-16);
+}
+
+    .rating{
+        font-size: var(--font-size-16);
+    }
+
+    .hero-img{
+        padding: 50px 20px;
+    }
+}
+
+.carousel-flip{
+  perspective: 1200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-flip .carousel-inner{
+  position: relative;
+}
+
+.carousel-flip .carousel-item{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.01s linear;
+  transform: none !important;
+  left: 0 !important;
+}
+
+.carousel-flip .carousel-item.active{
+  position: relative;
+  opacity: 1;
+}
+
+.carousel-flip .hero-slider-img{
+  border-radius: 8px;
+  object-fit: cover;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+  transform-origin: center center;
+  transform: perspective(1200px) rotateY(90deg);
+  opacity: 0;
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.carousel-flip .carousel-item.active .hero-slider-img{
+  transform: perspective(1200px) rotateY(0deg);
+  opacity: 1;
+}

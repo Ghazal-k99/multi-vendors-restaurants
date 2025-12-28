@@ -1,0 +1,7 @@
+.placeholder {
+  opacity: 0.6;
+}
+
+.cart-item-container .placeholder {
+  background-color: #e9ecef;
+}

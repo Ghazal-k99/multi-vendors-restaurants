@@ -1,0 +1,12 @@
+.time-picker-toggle {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+}
+
+.time-picker-menu {
+    padding: 8px;
+    width: 400px;
+}

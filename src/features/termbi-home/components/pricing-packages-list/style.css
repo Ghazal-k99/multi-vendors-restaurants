@@ -1,0 +1,16 @@
+.pricing-packages-list-container {
+    gap: 20px;
+}
+
+@media (max-width: 992px) {
+    .pricing-packages-list-container {
+        justify-content: center !important;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-packages-list-container {
+        padding: 0 15px;
+    }
+}

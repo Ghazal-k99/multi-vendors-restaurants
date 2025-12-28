@@ -1,0 +1,6 @@
+.send-btn{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-15);
+    font-weight: var(--font-weight-700);
+    background-color: var(--color-red);
+}

@@ -1,0 +1,51 @@
+.about-us-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-38);
+    font-weight: var(--font-weight-700); 
+}
+
+.about-us-container{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.color-word{
+    color: var(--color-orange);
+}
+
+.about-us-text{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-22);
+    font-weight: var(--font-weight-400);
+    width: 85%;
+    max-width: 900px;
+    margin: 0 auto;
+        
+    /* Entry animation */
+    opacity: 0;
+    transform: translateY(25px) scale(0.96);
+    animation: cardFadeIn 0.6s ease forwards;
+
+    /* Hover transition */
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.restaurant-name{
+    color: var(--color-orange);
+    font-weight: var(--font-weight-700);
+}
+
+@media (max-width: 768px){
+    .about-us-title{
+        font-size: var(--font-size-30);
+    }
+
+    .about-us-text{
+        font-size: var(--font-size-16);
+    }
+
+}

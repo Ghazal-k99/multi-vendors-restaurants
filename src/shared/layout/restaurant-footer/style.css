@@ -1,0 +1,13 @@
+.main-footer{
+    background-color: black;
+    color: #fff;
+}
+
+.footer-link{
+    color: #fff;
+}
+
+.sub-footer{
+    color: #fff;
+    background-color: var(--color-black);
+}

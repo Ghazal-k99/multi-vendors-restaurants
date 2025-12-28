@@ -1,0 +1,13 @@
+.confirmation-ordered-successfully{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-32);
+    font-weight: var(--font-weight-600);
+    color: #5d5d5d;
+}
+
+@media (max-width: 768px){
+    .confirmation-ordered-successfully{
+        font-size: var(--font-size-24);
+       
+    }
+}

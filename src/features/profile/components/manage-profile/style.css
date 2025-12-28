@@ -1,0 +1,48 @@
+.manage-profile-container{
+    font-family: var( --font-sf-pro);
+    padding: 20px 40px;
+    border-radius: 16px;
+}
+
+.manage-profile-title{
+    font-size: var(--font-size-22);
+    font-weight: var( --font-weight-700);
+}
+
+.user-name-title{
+    font-size: var(--font-size-14);
+    font-weight: var( --font-weight-700);
+}
+
+.manage-profile-input-label{
+    font-size: var(--font-size-14);
+    font-weight: var( --font-weight-500);
+}
+
+.manage-profile-input{
+    font-size: var(--font-size-14);
+    font-weight: var( --font-weight-400);
+    width: 80%;
+}
+
+.change-img-btn{
+    font-size: var(--font-size-14);
+    font-weight: var( --font-weight-400);
+    color: var(--color-red);
+    padding: 0;
+    margin: 0;
+}
+
+.save-change-btn{
+    background-color: var(--color-red);
+    padding: 10px 40px;
+}
+
+@media (max-width: 768px){
+    .manage-profile-input{
+        width: 100%;
+    }
+    .manage-profile-title{
+        text-align: center;
+    }
+}

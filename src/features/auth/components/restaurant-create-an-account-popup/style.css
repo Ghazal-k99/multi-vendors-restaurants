@@ -1,0 +1,51 @@
+.create-an-account-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-28);
+    font-weight: var(--font-weight-600);
+}
+
+.create-account-popup-container{
+    padding: 60px 100px !important;
+}
+
+.modal-create-account .modal-content{
+    border-radius: 16px !important;
+}
+
+.create-account-popup-container .continue-with-google-btn{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-500);
+    color: var(--color-dark-gray);
+    border-color: var(--color-white-grey);
+}
+
+.create-account-popup-container .continue-with-facebook-btn{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-500);
+    color: var(--color-dark-gray);
+    border-color: var(--color-white-grey);
+}
+
+.create-account-popup-container .new-in-termbi-title{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-400);
+}
+
+.create-account-popup-container .popup-input-label{
+    color: var(--color-dark-gray);
+}
+
+.create-account-popup-container input::placeholder{
+    color: var(--color-dark-gray);
+}
+
+.create-account-popup-container .password-eye-icon{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}

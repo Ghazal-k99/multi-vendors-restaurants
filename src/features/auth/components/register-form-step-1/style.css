@@ -1,0 +1,32 @@
+
+
+.tell-us-about-your-restaurant{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-700);
+}
+
+.input-label {
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-400);
+}
+
+.Next-button{
+    background-color: var(--color-red);
+}
+
+.You-already-have-an-account{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-400);
+}
+
+.login-btn{
+    color: var(--color-red);
+    text-decoration: none;
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-400);
+}
+

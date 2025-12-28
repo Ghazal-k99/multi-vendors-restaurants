@@ -1,0 +1,17 @@
+.review-text{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-400);
+}
+
+.review-date{
+    font-family: var(--font-sf-pro);
+    font-size: var(--font-size-10);
+    font-weight: var(--font-weight-400);
+    white-space: nowrap;
+}
+
+.review-container{
+    background-color: #F9F9F9;
+    border-radius: 16px;
+}

@@ -1,0 +1,7 @@
+.app-button{
+    font-family: var(--font-sf-pro);
+    font-weight: var(--font-weight-700);
+    padding: 3px 80px 3px 80px;
+    width: fit-content;
+    border: none;
+}

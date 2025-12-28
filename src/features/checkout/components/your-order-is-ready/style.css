@@ -1,0 +1,58 @@
+.your-order-is-ready-container{
+    width: 30%;
+    
+}
+
+.your-order-is-ready-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-30);
+    font-weight: var(--font-weight-600);
+    color: #5d5d5d;
+}
+
+.order-summary-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-600);
+    color: var(--color-red);
+}
+
+.summary-title{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-400);
+    color: --color-dark-gray;
+}
+
+.summary-details{
+    font-family: var(--font-inter);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-400);
+    color: --color-dark-gray;
+}
+
+.summary-total-price{
+    color: var(--color-red);
+}
+
+.your-order-is-ready-confirm-btn{
+    background-color: var(--color-red);
+    width: 60%;
+}
+
+@media (max-width: 768px){
+    .your-order-is-ready-container{
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .your-order-is-ready-title{
+        font-size: var(--font-size-24);
+    }
+
+    .your-order-is-ready-confirm-btn{
+        width: 100%;
+    }
+}
+
+

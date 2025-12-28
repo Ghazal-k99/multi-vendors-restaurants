@@ -1,0 +1,6 @@
+@media (max-width: 768px){
+    .food-list-container{
+        justify-content: center !important;
+        align-items: center;
+    }
+}
